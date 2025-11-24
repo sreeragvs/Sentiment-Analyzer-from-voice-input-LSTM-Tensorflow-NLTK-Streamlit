@@ -1,0 +1,10 @@
+streamlit
+sounddevice
+scipy
+speechrecognition
+tensorflow
+nltk
+joblib
+numpy
+pipwin
+pyaudio

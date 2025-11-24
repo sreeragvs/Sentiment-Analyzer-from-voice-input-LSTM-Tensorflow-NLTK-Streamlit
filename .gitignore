@@ -1,0 +1,8 @@
+*.pyc
+/.venv
+__pycache__/
+.env
+
+.ipynb_checkpoints/
+.ipynb_metadata/
+.ipynb_history/
